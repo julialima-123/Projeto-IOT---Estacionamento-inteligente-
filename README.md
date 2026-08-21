@@ -138,3 +138,11 @@ A cada saída de veículo, uma mensagem automática é enviada via WhatsApp info
 - **CallMeBot API** — envio de notificações via WhatsApp
 - **SPIFFS** — sistema de arquivos interno do ESP32 para persistência de dados
 - **Wokwi** — simulação do circuito
+
+## 🎓 Informações Acadêmicas
+
+Este projeto foi desenvolvido **academicamente, em dupla**, como parte de atividade avaliativa.
+
+**Alunas:**
+- Déborah Kelly Macedo de Sousa
+- Júlia Lima dos Santos
